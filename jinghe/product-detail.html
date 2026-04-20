@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>产品详情 - 境禾未来</title>
+    <style>
+        :root {
+            --primary-color: #00b4d8;
+            --accent-color: #2ec4b6;
+            --text-dark: #2b2d42;
+            --text-light: #8d99ae;
+            --white: #ffffff;
+            --bg-light: #f8f9fa;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'PingFang SC', sans-serif; background: var(--bg-light); color: var(--text-dark); }
+        a { text-decoration: none; color: inherit; }
+        
+        header { background: var(--white); padding: 1rem 5%; box-shadow: 0 2px 10px rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary-color); }
+        
+        .container { max-width: 1000px; margin: 50px auto; padding: 0 20px; }
+        
+        /* 详情网格 */
+        .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; background: var(--white); padding: 50px; border-radius: 30px; box-shadow: 0 20px 50px rgba(0,0,0,0.05); }
+        .product-img img { width: 100%; border-radius: 15px; }
+        
+        .product-info h1 { font-size: 2.5rem; margin-bottom: 10px; color: var(--text-dark); }
+        .price { font-size: 2rem; color: var(--primary-color); font-weight: bold; margin: 20px 0; display: block; }
+        .desc { color: var(--text-light); margin-bottom: 30px; line-height: 1.8; }
+        
+        .specs { margin-bottom: 40px; }
+        .specs li { margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid #eee; display: flex; justify-content: space-between; }
+        .specs span { color: var(--text-light); }
+        .specs strong { color: var(--text-dark); }
+        
+        .btn-buy { width: 100%; padding: 18px; background: var(--primary-color); color: white; border: none; border-radius: 10px; font-size: 1.1rem; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        .btn-buy:hover { background: var(--accent-color); }
+
+        /* 对比表 */
+        .comparison { margin-top: 50px; background: var(--white); padding: 50px; border-radius: 30px; }
+        .comparison h2 { text-align: center; margin-bottom: 40px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 20px; text-align: left; border-bottom: 1px solid #eee; }
+        th { color: var(--primary-color); font-size: 1.1rem; }
+        .highlight { color: var(--accent-color); font-weight: bold; }
+
+        /* 订单表单 */
+        .order-section { margin-top: 50px; background: var(--text-dark); padding: 50px; border-radius: 30px; color: white; }
+        .order-section h2 { margin-bottom: 30px; text-align: center; }
+        .form-group input { width: 100%; padding: 15px; margin-bottom: 15px; border-radius: 8px; border: none; background: rgba(255,255,255,0.1); color: white; }
+        .form-group input::placeholder { color: #aaa; }
+        
+        @media (max-width: 768px) { .detail-grid { grid-template-columns: 1fr; padding: 30px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">境禾未来</div>
+        <a href="index.html" style="color: var(--text-dark);"><i class="fas fa-arrow-left"></i> 返回首页</a>
+    </header>
+
+    <div class="container">
+        <!-- 产品主信息 -->
+        <div class="detail-grid">
+            <div class="product-img">
+                <img src="host.jpg" alt="主机" onerror="this.src='https://via.placeholder.com/600x400?text=Product'">
+            </div>
+            <div class="product-info">
+                <h1>智能水培管理主机 Pro</h1>
+                <span class="price">¥91,000</span>
+                <p class="desc">专为商业化水培农场设计的中央控制单元。采用工业级芯片，支持多路传感器接入，实现真正的无人值守种植。</p>
+                
+                <ul class="specs">
+                    <li><strong>控制精度</strong> <span>EC ±0.1ms/cm</span></li>
+                    <li><strong>屏幕尺寸</strong> <span>10.1寸 工业触摸屏</span></li>
+                    <li><strong>通讯方式</strong> <span>WiFi / 4G /
